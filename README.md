@@ -35,7 +35,7 @@ CiviCare is a full-stack municipal water management platform built for Phaltan M
 - Glassmorphism UI (terracotta/saffron theme)
 
 **Cloud & Integrations**
-- AWS EC2 + S3 (deployment)
+
 - Gemini AI API (chatbot, bill explainer, announcement suggester)
 - Twilio (SMS announcements)
 - Cloudinary (document/image uploads)
